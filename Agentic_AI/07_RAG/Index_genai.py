@@ -20,7 +20,7 @@ if not os.getenv("GEMINI_API_KEY"):
 print("GEMINI API key Loaded Successfully")
 
 # Load PDF document
-pdf_path = Path(__file__).parent / "nodejs.pdf"
+pdf_path = Path(__file__).parent / "nodejs1.pdf"
 loader = PyPDFLoader(file_path=pdf_path)
 docs = loader.load()
 
